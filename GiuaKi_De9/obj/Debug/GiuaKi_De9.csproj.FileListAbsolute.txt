@@ -1,0 +1,10 @@
+D:\c#\GiuaKi_De9\GiuaKi_De9\bin\Debug\GiuaKi_De9.exe.config
+D:\c#\GiuaKi_De9\GiuaKi_De9\bin\Debug\GiuaKi_De9.exe
+D:\c#\GiuaKi_De9\GiuaKi_De9\bin\Debug\GiuaKi_De9.pdb
+D:\c#\GiuaKi_De9\GiuaKi_De9\obj\Debug\GiuaKi_De9.csproj.AssemblyReference.cache
+D:\c#\GiuaKi_De9\GiuaKi_De9\obj\Debug\GiuaKi_De9.De9.resources
+D:\c#\GiuaKi_De9\GiuaKi_De9\obj\Debug\GiuaKi_De9.Properties.Resources.resources
+D:\c#\GiuaKi_De9\GiuaKi_De9\obj\Debug\GiuaKi_De9.csproj.GenerateResource.cache
+D:\c#\GiuaKi_De9\GiuaKi_De9\obj\Debug\GiuaKi_De9.csproj.CoreCompileInputs.cache
+D:\c#\GiuaKi_De9\GiuaKi_De9\obj\Debug\GiuaKi_De9.exe
+D:\c#\GiuaKi_De9\GiuaKi_De9\obj\Debug\GiuaKi_De9.pdb
