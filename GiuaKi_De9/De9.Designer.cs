@@ -53,6 +53,7 @@
             this.txtTenSV.Location = new System.Drawing.Point(170, 126);
             this.txtTenSV.Name = "txtTenSV";
             this.txtTenSV.Size = new System.Drawing.Size(243, 22);
+            this.txtTenSV.TabIndex = 8;
             // 
             // btnThem
             // 
@@ -127,6 +128,7 @@
             this.Name = "De9";
             this.Text = "Thêm Sửa Xóa";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.De9_FormClosing);
+            this.Load += new System.EventHandler(this.De9_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dGVDuLieu)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

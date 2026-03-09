@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\c#\\GiuaKi_De9\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{50D74B7D-5352-4198-94FF-102B672BE1C3}|GiuaKi_De9\\GiuaKi_De9.csproj|d:\\c#\\giuaki_de9\\giuaki_de9\\de9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{50D74B7D-5352-4198-94FF-102B672BE1C3}|GiuaKi_De9\\GiuaKi_De9.csproj|solutionrelative:giuaki_de9\\de9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{50D74B7D-5352-4198-94FF-102B672BE1C3}|GiuaKi_De9\\GiuaKi_De9.csproj|D:\\c#\\GiuaKi_De9\\giuaki_de9\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{50D74B7D-5352-4198-94FF-102B672BE1C3}|GiuaKi_De9\\GiuaKi_De9.csproj|solutionrelative:giuaki_de9\\sinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{50D74B7D-5352-4198-94FF-102B672BE1C3}|GiuaKi_De9\\GiuaKi_De9.csproj|D:\\c#\\GiuaKi_De9\\giuaki_de9\\de9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{50D74B7D-5352-4198-94FF-102B672BE1C3}|GiuaKi_De9\\GiuaKi_De9.csproj|solutionrelative:giuaki_de9\\de9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50D74B7D-5352-4198-94FF-102B672BE1C3}|GiuaKi_De9\\GiuaKi_De9.csproj|d:\\c#\\giuaki_de9\\giuaki_de9\\de9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50D74B7D-5352-4198-94FF-102B672BE1C3}|GiuaKi_De9\\GiuaKi_De9.csproj|solutionrelative:giuaki_de9\\de9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +26,21 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "De9.cs",
+              "DocumentMoniker": "D:\\c#\\GiuaKi_De9\\GiuaKi_De9\\De9.cs",
+              "RelativeDocumentMoniker": "GiuaKi_De9\\De9.cs",
+              "ToolTip": "D:\\c#\\GiuaKi_De9\\GiuaKi_De9\\De9.cs",
+              "RelativeToolTip": "GiuaKi_De9\\De9.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAASwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T05:19:58.04Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "SinhVien.cs",
               "DocumentMoniker": "D:\\c#\\GiuaKi_De9\\GiuaKi_De9\\SinhVien.cs",
               "RelativeDocumentMoniker": "GiuaKi_De9\\SinhVien.cs",
@@ -34,31 +48,22 @@
               "RelativeToolTip": "GiuaKi_De9\\SinhVien.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-09T05:33:14.518Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "De9.cs",
-              "DocumentMoniker": "D:\\c#\\GiuaKi_De9\\GiuaKi_De9\\De9.cs",
-              "RelativeDocumentMoniker": "GiuaKi_De9\\De9.cs",
-              "ToolTip": "D:\\c#\\GiuaKi_De9\\GiuaKi_De9\\De9.cs",
-              "RelativeToolTip": "GiuaKi_De9\\De9.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAHkAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-07T05:19:58.04Z",
+              "WhenOpened": "2026-03-09T05:33:14.518Z",
+              "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "De9.cs [Design]",
               "DocumentMoniker": "D:\\c#\\GiuaKi_De9\\GiuaKi_De9\\De9.cs",
               "RelativeDocumentMoniker": "GiuaKi_De9\\De9.cs",
               "ToolTip": "D:\\c#\\GiuaKi_De9\\GiuaKi_De9\\De9.cs [Design]",
               "RelativeToolTip": "GiuaKi_De9\\De9.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-07T05:15:30.516Z"
+              "WhenOpened": "2026-03-07T05:15:30.516Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
             }
           ]
         }

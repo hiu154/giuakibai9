@@ -110,13 +110,8 @@ namespace GiuaKi_De9
                 txtTenSV.Text = mang[thutumangchon].Ten;
             }
         }
-        private void txtTenSV_TextChanged(object sender, EventArgs e)
-        {
 
-
-        }
-
-        private void txtMSSV_TextChanged(object sender, EventArgs e)
+        private void De9_Load(object sender, EventArgs e)
         {
 
         }
